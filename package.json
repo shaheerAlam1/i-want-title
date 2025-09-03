@@ -1,0 +1,20 @@
+{
+  "name": "node-title-fetcher",
+  "version": "1.0.0",
+  "description": "Title Fetcher implemented with various control flow styles",
+  "main": "server-callbacks.js",
+  "scripts": {
+    "callbacks": "node server-callbacks.js",
+    "asyncjs": "node server-async-lib.js",
+    "promises": "node server-promises.js",
+    "await": "node server-async-await.js",
+    "rxjs": "node server-rxjs.js"
+  },
+  "dependencies": {
+    "async": "^3.2.5",
+    "rxjs": "^7.8.1"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
